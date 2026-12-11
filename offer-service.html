@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offer a Service - Student Services Marketplace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container top">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Borg El Arab Technological University">
+      <span>Student Services<br>Marketplace</span>
+    </a>
+    <button id="menuBtn">Menu</button>
+  </div>
+  <nav id="nav">
+    <div class="container">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="categories.html">Categories</a>
+      <a href="providers.html">Providers</a>
+      <a href="request.html">Request</a>
+      <a class="active" href="offer-service.html">Offer Service</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="faq.html">FAQ</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Sign Up</a>
+    </div>
+  </nav>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <h1>Offer a Service</h1>
+    <p>Add your own service so other students can find you.</p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <form class="check-form" novalidate>
+      <div>
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" required>
+        <span class="error"></span>
+      </div>
+
+      <div>
+        <label for="title">Service name</label>
+        <input type="text" id="title" name="title" required>
+        <span class="error"></span>
+      </div>
+
+      <div>
+        <label for="category">Category</label>
+        <select id="category" name="category" required>
+          <option value="">-- Choose --</option>
+          <option>Tutoring</option>
+          <option>Graphic Design</option>
+          <option>Printing</option>
+          <option>Programming</option>
+          <option>Writing</option>
+        </select>
+        <span class="error"></span>
+      </div>
+
+      <div>
+        <label for="price">Price (EGP)</label>
+        <input type="text" id="price" name="price" required>
+        <span class="error"></span>
+      </div>
+
+      <div>
+        <label for="phone">Phone</label>
+        <input type="text" id="phone" name="phone" placeholder="01XXXXXXXXX" required>
+        <span class="error"></span>
+      </div>
+
+      <div>
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="4" required></textarea>
+        <span class="error"></span>
+      </div>
+
+      <button class="btn" type="submit">Submit Service</button>
+    </form>
+
+    <div class="success" id="success">Your service was submitted successfully. It will appear after review.</div>
+  </div>
+</section>
+
+<footer>
+  <p>Web Development I Project - Borg El Arab Technological University</p>
+  <p><a href="faq.html">FAQ</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

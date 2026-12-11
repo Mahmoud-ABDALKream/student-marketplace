@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Student Services Marketplace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container top">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Borg El Arab Technological University">
+      <span>Student Services<br>Marketplace</span>
+    </a>
+    <button id="menuBtn">Menu</button>
+  </div>
+  <nav id="nav">
+    <div class="container">
+      <a class="active" href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="categories.html">Categories</a>
+      <a href="providers.html">Providers</a>
+      <a href="request.html">Request</a>
+      <a href="offer-service.html">Offer Service</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="faq.html">FAQ</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Sign Up</a>
+    </div>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="container">
+    <h1>Student Services Marketplace</h1>
+    <p>Find tutoring, graphic design, printing and more, all offered by students of Borg El Arab Technological University.</p>
+    <form class="hero-search" id="heroSearch">
+      <input type="text" id="heroText" placeholder="What do you need? e.g. tutoring, logo, printing">
+      <button class="btn lime" type="submit">Search</button>
+    </form>
+    <a class="btn outline" href="services.html">Browse Services</a>
+    <a class="btn outline" href="offer-service.html">Offer a Service</a>
+  </div>
+</div>
+
+<div class="container">
+  <div class="stats">
+    <div class="stat"><b>8</b>Services</div>
+    <div class="stat"><b>5</b>Categories</div>
+    <div class="stat"><b>6</b>Student Providers</div>
+    <div class="stat"><b>Free</b>To Join</div>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <h2>Latest Services</h2>
+    <div class="grid" id="featured"></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Categories</h2>
+    <div class="grid" id="catList"></div>
+  </div>
+</section>
+
+<footer>
+  <p>Web Development I Project - Borg El Arab Technological University</p>
+  <p><a href="faq.html">FAQ</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
